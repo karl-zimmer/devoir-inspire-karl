@@ -8,3 +8,7 @@ Je pratique le basketball et la course à pied (Ligne modification exercice 2).
 # Mes passions
 
 J'aime le sport, l'informatique et quelques personnes dont je vais taire les noms
+
+# Ce que j'attends d'INSPIRE
+
+J'attends d'INSPIRE que les différents travaux que je vais effectuer me permettent d'évoluer en termes de compétences, quel que soit le domaine.
