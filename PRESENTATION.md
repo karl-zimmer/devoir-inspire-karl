@@ -1,3 +1,4 @@
+# Version B
 # Karl Zimmer
 
 Étudiant en première année du cycle ingénieur (FISE1) à Télécom Saint-Étienne.
